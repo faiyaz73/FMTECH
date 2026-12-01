@@ -16,18 +16,18 @@ const quickLinks = [
 ];
 
 const services = [
-  { label: "Website Development", href: "/services/website-development" },
-  { label: "SEO Optimization", href: "/services/seo" },
-  { label: "Off Page SEO", href: "/services/off-page-seo" },
-  { label: "On Page SEO", href: "/services/on-page-seo" },
-  { label: "Technical SEO", href: "/services/technical-seo" },
-  { label: "Content Writing", href: "/services/content-writing" },
-  { label: "Email Marketing", href: "/services/email-marketing" },
-  { label: "Google Business Profile", href: "/services/google-business-profile" },
-  { label: "Meta Ads", href: "/services/meta-ads" },
-  { label: "Google Ads", href: "/services/google-ads" },
-  { label: "Social Media Optimization", href: "/services/smo" },
-  { label: "Graphic Designing", href: "/services/graphic-designing" },
+  { label: "Website Development", href: "/website-development" },
+  { label: "SEO Optimization", href: "/seo-optimization" },
+  { label: "Off Page SEO", href: "/offpage" },
+  { label: "On Page SEO", href: "/onpage" },
+  { label: "Technical SEO", href: "/technical" },
+  { label: "Content Writing", href: "/content-writing" },
+  { label: "Email Marketing", href: "/email-marketing" },
+  { label: "Google Business Profile", href: "/google-my-business" },
+  { label: "Meta Ads", href: "/meta-ads" },
+  { label: "Google Ads", href: "/googleAds" },
+  { label: "Social Media Optimization", href: "/socile-media-optimization" },
+  { label: "Graphic Designing", href: "/graphicDesign" },
 ];
 
 const socialLinks = [

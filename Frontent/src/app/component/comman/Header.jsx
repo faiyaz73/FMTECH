@@ -12,19 +12,19 @@ const mainLinks = [
 ];
 
 const services = [
-  { label: "Website Development", href: "/services/website-development" },
-  { label: "SMO", href: "/services/smo" },
-  { label: "Email Marketing", href: "/services/email-marketing" },
-  { label: "Content Writing", href: "/services/content-writing" },
-  { label: "Meta Ads", href: "/services/meta-ads" },
-  { label: "Google Ads", href: "/services/google-ads" },
-  { label: "GMB (Google My Business)", href: "/services/GMB (Google My Business)" },
+  { label: "Website Development", href: "/website-development" },
+  { label: "SMO", href: "/smo" },
+  { label: "Email Marketing", href: "/email-marketing" },
+  { label: "Content Writing", href: "/content-writing" },
+  { label: "Meta Ads", href: "/meta-ads" },
+  { label: "Google Ads", href: "/google-ads" },
+  { label: "GMB (Google My Business)", href: "/GMB (Google My Business)" },
 ];
 
 const seoServices = [
-  { label: "Off Page SEO", href: "/services/off-page-seo" },
-  { label: "On Page SEO", href: "/services/on-page-seo" },
-  { label: "Technical SEO", href: "/services/technical-seo" },
+  { label: "Off Page SEO", href: "/offpage" },
+  { label: "On Page SEO", href: "/onpage" },
+  { label: "Technical SEO", href: "/technical" },
 ];
 
 const portfolioItems = [
@@ -109,7 +109,7 @@ function ServicesLinks({
       <div className="flex items-center">
         <Link
           className={`${linkClass} min-w-0 flex-1`}
-          href="/services/seo"
+          href="/seo-opt"
           onClick={onNavigate}
         >
           SEO
