@@ -5,6 +5,7 @@ import {
   ArrowUpRight,
   Mail,
   Phone,
+  MessageCircle
 } from "lucide-react";
 
 const quickLinks = [
@@ -222,7 +223,31 @@ export default function Footer() {
       >
         <ArrowUp aria-hidden="true" className="h-5 w-5" />
       </a>
+       <div className="fixed bottom-0 left-0 z-[999] w-full border-t border-white/10 bg-[#0B0D10]/95 p-2 backdrop-blur-xl">
+      <div className="mx-auto flex w-full max-w-7xl gap-2">
 
+        {/* Call Button - 50% */}
+        <a
+          href="tel:+918130160306"
+          className="flex w-1/2 items-center justify-center gap-2 rounded-full border border-white/15 bg-[#191D22] px-4 py-5 text-sm font-bold text-white transition-all duration-300 hover:border-[#E64A19] hover:bg-[#24282D]"
+        >
+          <Phone size={18} />
+          Call Now
+        </a>
+
+        {/* WhatsApp Button - 50% */}
+        <a
+          href="https://wa.me/918130160306"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex w-1/2 items-center justify-center gap-2 rounded-full bg-[#E64A19] px-4 py-5 text-sm font-bold text-white transition-all duration-300 hover:bg-[#FF5722]"
+        >
+          <MessageCircle size={18} />
+          WhatsApp
+        </a>
+
+      </div>
+    </div>
     </footer>
   );
 }
