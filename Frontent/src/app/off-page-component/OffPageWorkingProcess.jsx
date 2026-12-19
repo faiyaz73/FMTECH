@@ -23,7 +23,7 @@ const processSteps = [
     number: "02",
     title: "Competitor Analysis",
     description:
-      "We analyze competitor backlink profiles, referring domains and industry opportunities to discover potential growth areas.",
+      "We analyze competitor backlink profiles, referring domains and industry opportunities to discover potential growth areas potential growth areas.",
     icon: BarChart3,
   },
   {

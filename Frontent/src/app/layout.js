@@ -3,7 +3,10 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "./component/comman/Header";
 import Footer from "./component/comman/Footer";
-
+import SocialLinks from "./component/comman/SocialLinks";
+import "./globals.css";
+import WhatsAppButton from "./component/comman/WhatsAppButton";
+import CallButton from "./component/comman/CallButton";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -27,6 +30,9 @@ export default function RootLayout({ children }) {
     >
       <body id="top">
         <Header />
+        <WhatsAppButton/>
+        <CallButton/>
+        <SocialLinks/>
         {children}
         <Footer/>
       </body>
