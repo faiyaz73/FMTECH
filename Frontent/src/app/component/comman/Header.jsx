@@ -109,10 +109,10 @@ function ServicesLinks({
       <div className="flex items-center">
         <Link
           className={`${linkClass} min-w-0 flex-1`}
-          href="/seo-opt"
+          href="/seo-optimization"
           onClick={onNavigate}
         >
-          SEO
+          SEO 
         </Link>
         <button
           aria-controls={mobile ? "mobile-seo-links" : "desktop-seo-links"}
